@@ -551,24 +551,37 @@
     <!-- Animated SVG Flight Vector -->
     <div class="flight-vector-box reveal">
       <svg class="flight-vector-svg" viewBox="0 0 1000 90" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="40" cy="65" r="4" fill="#38bdf8" />
-        <text x="40" y="84" fill="#9ca3af" font-size="10" letter-spacing="2" text-anchor="middle">AMM / CMM</text>
+  <!-- Waypoint 1 (Start) -->
+  <circle cx="40" cy="65" r="4" fill="#38bdf8" />
+  <text x="40" y="84" fill="#9ca3af" font-size="10" letter-spacing="2" text-anchor="middle">AMM / CMM</text>
 
-        <circle cx="500" cy="25" r="4" fill="#38bdf8" />
-        <text x="500" y="14" fill="#9ca3af" font-size="10" letter-spacing="2" text-anchor="middle">S1000D XML</text>
+  <!-- Waypoint 2 (New) -->
+  <circle cx="270" cy="35" r="4" fill="#38bdf8" />
+  <text x="270" y="23" fill="#9ca3af" font-size="10" letter-spacing="2" text-anchor="middle">ATA iSpec 2200</text>
 
-        <circle cx="960" cy="65" r="4" fill="#38bdf8" />
-        <text x="960" y="84" fill="#9ca3af" font-size="10" letter-spacing="2" text-anchor="middle">FLIGHT READY</text>
+  <!-- Waypoint 3 (Peak) -->
+  <circle cx="500" cy="25" r="4" fill="#38bdf8" />
+  <text x="500" y="13" fill="#9ca3af" font-size="10" letter-spacing="2" text-anchor="middle">S1000D XML</text>
 
-        <path id="flightArc" class="vector-dash" d="M 40 65 Q 500 -15 960 65" stroke="rgba(56, 189, 248, 0.45)" stroke-width="1.5" fill="none" />
+  <!-- Waypoint 4 (New) -->
+  <circle cx="730" cy="35" r="4" fill="#38bdf8" />
+  <text x="730" y="23" fill="#9ca3af" font-size="10" letter-spacing="2" text-anchor="middle">ASD-STE100</text>
 
-        <g>
-          <path transform="scale(-1, 1)" d="M-8,-2 L2,-2 L6,-8 L9,-8 L7,-2 L12,-2 L14,-5 L16,-5 L15,0 L16,5 L14,5 L12,2 L7,2 L9,8 L6,8 L2,2 L-8,2 Z" fill="#ffffff" />
-          <animateMotion dur="9s" repeatCount="indefinite" rotate="auto">
-            <mpath href="#flightArc" />
-          </animateMotion>
-        </g>
-      </svg>
+  <!-- Waypoint 5 (End) -->
+  <circle cx="960" cy="65" r="4" fill="#38bdf8" />
+  <text x="960" y="84" fill="#9ca3af" font-size="10" letter-spacing="2" text-anchor="middle">FLIGHT READY</text>
+
+  <!-- Curved Flight Path -->
+  <path id="flightArc" class="vector-dash" d="M 40 65 Q 500 -15 960 65" stroke="rgba(56, 189, 248, 0.45)" stroke-width="1.5" fill="none" />
+
+  <!-- Gliding Jet Following the Curve -->
+  <g>
+    <path transform="scale(-1, 1)" d="M-8,-2 L2,-2 L6,-8 L9,-8 L7,-2 L12,-2 L14,-5 L16,-5 L15,0 L16,5 L14,5 L12,2 L7,2 L9,8 L6,8 L2,2 L-8,2 Z" fill="#ffffff" />
+    <animateMotion dur="9s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#flightArc" />
+    </animateMotion>
+  </g>
+</svg>
     </div>
 
     <div class="metrics-grid">
@@ -614,102 +627,117 @@
     </div>
   </div>
 
-  <section id="capabilities">
-    <div class="section-header reveal">
-      <span class="eyebrow">Technical Stack</span>
-      <h2>Standards, Markup & Tooling</h2>
-    </div>
+  <div id="capabilities" style="position: relative; width: 100%; overflow: hidden; border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+    <video class="bg-video auto-video" muted loop playsinline>
+      <source src="standards-bg.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay"></div>
 
-    <div class="cards-grid">
-      <div class="card reveal delay-1">
-        <span class="card-tag">01 // Publications</span>
-        <h3>Maintenance Manuals</h3>
-        <p>
-          End-to-end authoring and revision of Aircraft Maintenance Manuals (AMM), Component
-          Maintenance Manuals (CMM), Engine Maintenance Manuals (EMM), Service Bulletins (SB), and Illustrated Parts Data (IPD).
-        </p>
+    <section style="position: relative; z-index: 2;">
+      <div class="section-header reveal">
+        <span class="eyebrow">Technical Stack</span>
+        <h2>Standards, Markup & Tooling</h2>
       </div>
 
-      <div class="card reveal delay-2">
-        <span class="card-tag">02 // Specifications</span>
-        <h3>Aerospace Standards</h3>
-        <p>
-          Strict adherence to international aviation documentation schemas, structured authoring
-          rules, and controlled language standards.
-        </p>
-        <div class="pill-list">
-          <span class="pill">S1000D 4.2</span>
-          <span class="pill">ATA iSpec 2200</span>
-          <span class="pill">ASD-STE100</span>
-          <span class="pill">XML / SGML</span>
-          <span class="pill">DITA</span>
-          <span class="pill">FOSI</span>
+      <div class="cards-grid">
+        <div class="card reveal delay-1" style="background: rgba(11, 13, 18, 0.82); backdrop-filter: blur(8px);">
+          <span class="card-tag">01 // Publications</span>
+          <h3>Maintenance Manuals</h3>
+          <p>
+            End-to-end authoring and revision of Aircraft Maintenance Manuals (AMM), Component
+            Maintenance Manuals (CMM), Engine Maintenance Manuals (EMM), Service Bulletins (SB), and Illustrated Parts Data (IPD).
+          </p>
+        </div>
+
+        <div class="card reveal delay-2" style="background: rgba(11, 13, 18, 0.82); backdrop-filter: blur(8px);">
+          <span class="card-tag">02 // Specifications</span>
+          <h3>Aerospace Standards</h3>
+          <p>
+            Strict adherence to international aviation documentation schemas, structured authoring
+            rules, and controlled language standards.
+          </p>
+          <div class="pill-list">
+            <span class="pill">S1000D 4.2</span>
+            <span class="pill">ATA iSpec 2200</span>
+            <span class="pill">ASD-STE100</span>
+            <span class="pill">XML / SGML</span>
+            <span class="pill">DITA</span>
+            <span class="pill">FOSI</span>
+          </div>
+        </div>
+
+        <div class="card reveal delay-3" style="background: rgba(11, 13, 18, 0.82); backdrop-filter: blur(8px);">
+          <span class="card-tag">03 // Tools & Software</span>
+          <h3>Authoring & Illustration</h3>
+          <p>
+            Hands-on production across industry-standard XML editors, technical illustration suites,
+            and aerospace content management environments.
+          </p>
+          <div class="pill-list">
+            <span class="pill">Arbortext Editor</span>
+            <span class="pill">Arbortext IsoDraw</span>
+            <span class="pill">DACAS</span>
+            <span class="pill">Solid Works</span>
+          </div>
         </div>
       </div>
+    </section>
+  </div>
 
-      <div class="card reveal delay-3">
-        <span class="card-tag">03 // Software</span>
-        <h3>Authoring & Illustration</h3>
-        <p>
-          Hands-on production across industry-standard XML editors, technical illustration suites,
-          and aerospace content management environments.
-        </p>
-        <div class="pill-list">
-          <span class="pill">Arbortext Editor</span>
-          <span class="pill">Arbortext IsoDraw</span>
-          <span class="pill">DACAS</span>
+  <div id="experience" style="position: relative; width: 100%; overflow: hidden; border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+    <video class="bg-video auto-video" muted loop playsinline>
+      <source src="experience-bg.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay" style="background: rgba(0, 0, 0, 0.74);"></div>
+
+    <section style="position: relative; z-index: 2;">
+      <div class="section-header reveal">
+        <span class="eyebrow">Career Trajectory</span>
+        <h2>Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal delay-1">
+          <div class="timeline-meta">LGM India // Pune</div>
+          <h3>Aerospace Technical Writer & Documentation Specialist</h3>
+          <p>
+            Authoring and validating S1000D and ATA-compliant aerospace technical publications,
+            delivering project closure packages including Thales AVS deliverables, and ensuring
+            strict XML/SGML structural integrity.
+          </p>
+        </div>
+
+        <div class="timeline-item reveal delay-2">
+          <div class="timeline-meta">Freelance // AI & LLM Systems</div>
+          <h3>AI Prompt Writer, Trainer & Evaluator</h3>
+          <p>
+            Designing high-signal LLM prompts, authoring evaluation SOPs, and validating
+            algorithmic problem sets, Chain-of-Thought (CoT) reasoning chains, LaTeX formatting,
+            JSON rubrics, and Docker-based test suites across leading AI platforms.
+          </p>
+        </div>
+
+        <div class="timeline-item reveal delay-3">
+          <div class="timeline-meta">Alten India // Aerospace</div>
+          <h3>AMM Technical Author</h3>
+          <p>
+            Authoring and validating ISpec 2200, S1000D and ATA-compliant aerospace technical publications,
+            delivering project closure packages including Thales AVS deliverables, and ensuring
+            strict XML/SGML structural integrity.
+          </p>
+        </div>
+
+        <div class="timeline-item reveal delay-3">
+          <div class="timeline-meta">Cyient // Aerospace</div>
+          <h3>Reliability Engineer & Technical Author</h3>
+          <p>
+            Combined engineering reliability analysis with structured technical authoring to produce
+            accurate, maintainable documentation for complex aerospace systems.
+          </p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section id="experience">
-    <div class="section-header reveal">
-      <span class="eyebrow">Career Trajectory</span>
-      <h2>Experience</h2>
-    </div>
-
-    <div class="timeline">
-      <div class="timeline-item reveal delay-1">
-        <div class="timeline-meta">LGM India // Pune</div>
-        <h3>Aerospace Technical Writer & Documentation Specialist</h3>
-        <p>
-          Authoring and validating S1000D and ATA-compliant aerospace technical publications,
-          delivering project closure packages including Thales AVS deliverables, and ensuring
-          strict XML/SGML structural integrity.
-        </p>
-      </div>
-
-      <div class="timeline-item reveal delay-2">
-        <div class="timeline-meta">Freelance // AI & LLM Systems</div>
-        <h3>AI Prompt Writer, Trainer & Evaluator</h3>
-        <p>
-          Designing high-signal LLM prompts, authoring evaluation SOPs, and validating
-          algorithmic problem sets, Chain-of-Thought (CoT) reasoning chains, LaTeX formatting,
-          JSON rubrics, and Docker-based test suites across leading AI platforms.
-        </p>
-      </div>
-	  
-	  <div class="timeline-item reveal delay-3">
-        <div class="timeline-meta">Alten India // Aerospace</div>
-        <h3>AMM Technical Author</h3>
-        <p>
-          Authoring and validating ISpec 2200, S1000D and ATA-compliant aerospace technical publications,
-          delivering project closure packages including Thales AVS deliverables, and ensuring
-          strict XML/SGML structural integrity.
-        </p>
-      </div>
-
-      <div class="timeline-item reveal delay-3">
-        <div class="timeline-meta">Cyient // Aerospace</div>
-        <h3>Reliability Engineer & Technical Author</h3>
-        <p>
-          Combined engineering reliability analysis with structured technical authoring to produce
-          accurate, maintainable documentation for complex aerospace systems.
-        </p>
-      </div>
-    </div>
-  </section>
+    </section>
+  </div>
 
   <div id="ai-tools" style="position: relative; width: 100%; overflow: hidden; border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
     <video class="bg-video auto-video" muted loop playsinline>
